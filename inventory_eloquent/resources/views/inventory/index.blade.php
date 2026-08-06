@@ -1,8 +1,13 @@
 {{--
 Reflection:
-Eloquent simplified how I interacted with the database.
-It helped me write less code and think in objects instead of queries.
-It’s a more modern, scalable way to work with data.
+{{--
+Reflection:
+This assignment went smoother than I expected. Compared to previous assignments,
+it felt easier because I did not have to write as much database code. After the
+database and migration were set up, Eloquent made inserting and displaying the
+items straightforward. I liked how the model handled much of the database work
+for me.
+--}}
 --}}
 
 <!DOCTYPE html>
